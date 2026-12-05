@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "default_daily_count": 15,
   "source": "01_기초_동사형용사.json",
   "entries": [
+    {
+      "date": "2026-12-05",
+      "day": 217,
+      "title": "Day 217 난이도별 영단어 0개",
+      "generation_version": "dictionary-source-v2",
+      "items": []
+    },
     {
       "date": "2026-12-04",
       "day": 216,
