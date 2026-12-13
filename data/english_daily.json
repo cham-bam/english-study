@@ -1,8 +1,226 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "default_daily_count": 15,
   "source": "01_기초_동사형용사.json",
   "entries": [
+    {
+      "date": "2026-12-13",
+      "day": 225,
+      "title": "Day 225 일요일 복습 영단어 15개",
+      "generation_version": "dictionary-source-v2",
+      "items": [
+        {
+          "difficulty": "초급",
+          "word": "skip",
+          "meaning": "건너뛰다",
+          "example": "Don't skip breakfast.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/skip"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "pry",
+          "meaning": "억지로 열다",
+          "example": "He tried to pry open the lid.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/pry"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "roam",
+          "meaning": "돌아다니다",
+          "example": "The dog roams the yard.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/roam"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "hunt",
+          "meaning": "찾다",
+          "example": "They hunt for clues.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hunt"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "tease",
+          "meaning": "놀리다",
+          "example": "Don't tease your friend.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tease"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "appraise",
+          "meaning": "평가하다",
+          "example": "A manager appraises the work.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/appraise"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "broaden",
+          "meaning": "넓히다",
+          "example": "Travel can broaden your view.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/broaden"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "temporary",
+          "meaning": "임시의",
+          "example": "We need a temporary fix.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/temporary"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "compact",
+          "meaning": "작고 밀집한",
+          "example": "The device is compact.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/compact"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "systematic",
+          "meaning": "체계적인",
+          "example": "Use a systematic approach.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/systematic"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "ameliorate",
+          "meaning": "개선하다",
+          "example": "The policy may ameliorate the issue.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/ameliorate"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "eschew",
+          "meaning": "피하다",
+          "example": "She eschews processed food.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/eschew"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "exculpate",
+          "meaning": "무죄를 입증하다",
+          "example": "The evidence may exculpate him.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/exculpate"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "expatiate",
+          "meaning": "장황하게 설명하다",
+          "example": "He expatiated on the topic for hours.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/expatiate"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "expunge",
+          "meaning": "삭제하다",
+          "example": "The clerk expunged the record.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/expunge"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "day": 224,
