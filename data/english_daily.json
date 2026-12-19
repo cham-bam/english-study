@@ -1,8 +1,226 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "default_daily_count": 15,
   "source": "01_기초_동사형용사.json",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "day": 231,
+      "title": "Day 231 일요일 복습 영단어 15개",
+      "generation_version": "dictionary-source-v2",
+      "items": [
+        {
+          "difficulty": "초급",
+          "word": "admire",
+          "meaning": "존경하다",
+          "example": "I admire your patience.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/admire"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "iron",
+          "meaning": "다리미질하다",
+          "example": "I iron my shirt.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/iron"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "snap",
+          "meaning": "딱 부러지다",
+          "example": "The twig snapped under his foot.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/snap"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "read",
+          "meaning": "읽다",
+          "example": "I read before bed.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/read"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "grin",
+          "meaning": "씩 웃다",
+          "example": "The child grins at the joke.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/grin"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "reliable",
+          "meaning": "믿을 수 있는",
+          "example": "We need reliable data.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/reliable"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "amplify",
+          "meaning": "증폭하다",
+          "example": "The speaker amplifies the sound.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/amplify"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "portable",
+          "meaning": "휴대 가능한",
+          "example": "This portable charger fits my bag.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/portable"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "integral",
+          "meaning": "필수적인",
+          "example": "Feedback is integral to learning.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/integral"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "launch",
+          "meaning": "시작하다",
+          "example": "They launch the project today.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/launch"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "demur",
+          "meaning": "이의를 제기하다",
+          "example": "She demurred at the request.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/demur"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "deprecate",
+          "meaning": "낮추어 평가하다",
+          "example": "She deprecates wasteful spending.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/deprecate"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "heterodox",
+          "meaning": "이단적인",
+          "example": "The scholar offered a heterodox view.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/heterodox"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "impecunious",
+          "meaning": "무일푼의",
+          "example": "He was an impecunious student.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/impecunious"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "impugn",
+          "meaning": "비난하다",
+          "example": "Do not impugn her honesty.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/impugn"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "day": 230,
