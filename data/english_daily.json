@@ -1,8 +1,226 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "default_daily_count": 15,
   "source": "01_기초_동사형용사.json",
   "entries": [
+    {
+      "date": "2026-12-27",
+      "day": 238,
+      "title": "Day 238 일요일 복습 영단어 15개",
+      "generation_version": "dictionary-source-v2",
+      "items": [
+        {
+          "difficulty": "초급",
+          "word": "tickle",
+          "meaning": "간지럽히다",
+          "example": "The feather tickles my nose.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tickle"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "twirl",
+          "meaning": "빙빙 돌리다",
+          "example": "The dancer twirls on stage.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/twirl"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "tap",
+          "meaning": "톡톡 두드리다",
+          "example": "She tapped the table twice.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tap"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "peek",
+          "meaning": "슬쩍 보다",
+          "example": "Don't peek at the answer.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/peek"
+            }
+          ]
+        },
+        {
+          "difficulty": "초급",
+          "word": "bounce",
+          "meaning": "튀다",
+          "example": "The ball bounces high.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/bounce"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "durable",
+          "meaning": "오래가는",
+          "example": "The case is durable.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/durable"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "contribute",
+          "meaning": "기여하다",
+          "example": "Everyone contributes ideas.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/contribute"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "register",
+          "meaning": "등록하다",
+          "example": "Register the device online.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/register"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "direct",
+          "meaning": "직접적인",
+          "example": "Give a direct answer.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/direct"
+            }
+          ]
+        },
+        {
+          "difficulty": "중급",
+          "word": "relevant",
+          "meaning": "관련 있는",
+          "example": "Only relevant details matter.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/relevant"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "reprobate",
+          "meaning": "불량자",
+          "example": "The story follows a lovable reprobate.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/reprobate"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "recondite",
+          "meaning": "난해한",
+          "example": "The text is recondite.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/recondite"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "abjure",
+          "meaning": "단념하다",
+          "example": "He abjured his bad habit.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/abjure"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "acquiesce",
+          "meaning": "묵인하다",
+          "example": "She acquiesced in the decision.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/acquiesce"
+            }
+          ]
+        },
+        {
+          "difficulty": "고급",
+          "word": "salubrious",
+          "meaning": "건강에 좋은",
+          "example": "The climate is salubrious.",
+          "exampleKo": "",
+          "note": "일요일 복습 단어입니다. 어렵게 느꼈거나 최근에 다시 확인할 가치가 있는 단어로, 예문을 먼저 읽고 뜻을 떠올려보세요.",
+          "sources": [
+            {
+              "label": "Oxford Learner's Dictionaries",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/salubrious"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "day": 237,
